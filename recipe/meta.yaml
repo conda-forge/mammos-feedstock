@@ -1,6 +1,5 @@
 {% set name = "mammos" %}
 {% set version = "0.14.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -22,13 +21,12 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - mammos-ai ==0.2.0
-    - mammos-analysis ==0.6.0
-    - mammos-dft ==0.5.0
-    - mammos-entity ==0.13.0
-    - mammos-mumag ==0.11.0
-    - mammos-spindynamics ==0.4.0
-    - mammos-units ==0.3.2
+    - mammos-ai ==0.4.0
+    - mammos-analysis ==0.7.0
+    - mammos-dft ==0.6.0
+    - mammos-entity ==0.16.0
+    - mammos-spindynamics ==0.5.0
+    - mammos-units ==0.3.3
 
 test:
   imports:
@@ -43,7 +41,7 @@ about:
   home: https://mammos-project.github.io
   doc_url: https://mammos-project.github.io/mammos
   dev_url: https://github.com/MaMMoS-project/mammos
-  summary: A multiphysics simulation suite for magnetic materials.
+  summary: Magnetic Multiscale Modeling Suite.
   license: MIT
   license_file: LICENSE
 
@@ -53,3 +51,4 @@ extra:
     - fangohr
     - lang-m
     - swapneelap
+    - adamsmp92
