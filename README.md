@@ -7,7 +7,7 @@ Home: https://mammos-project.github.io
 
 Package license: MIT
 
-Summary: A multiphysics simulation suite for magnetic materials.
+Summary: Magnetic Multiscale Modeling Suite.
 
 Development: https://github.com/MaMMoS-project/mammos
 
@@ -191,6 +191,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@adamsmp92](https://github.com/adamsmp92/)
 * [@andrea-petrocchi](https://github.com/andrea-petrocchi/)
 * [@fangohr](https://github.com/fangohr/)
 * [@lang-m](https://github.com/lang-m/)
