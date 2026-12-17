@@ -31,8 +31,9 @@ requirements:
 test:
   imports:
     - mammos
-  commands:
-    - pip check
+  # tommos-adapter is not yet available on conda-forge -> disable pip check for now
+  #commands:
+  #  - pip check
   requires:
     - python {{ python_min }}
     - pip
